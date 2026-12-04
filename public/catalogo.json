@@ -500,6 +500,17 @@
           "codigo": "BRI-03"
         },
         {
+          "nome": "ESPADA ARTICULADA",
+          "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
+          "preco": "34,99",
+          "foto": "",
+          "cores": [],
+          "combos": {},
+          "maisVendido": null,
+          "esgotado": false,
+          "codigo": "BRI-06"
+        },
+        {
           "nome": "ESTRELA ARTICULADA",
           "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
           "preco": "24,99",
