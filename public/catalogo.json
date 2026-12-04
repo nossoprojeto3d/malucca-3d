@@ -31,6 +31,22 @@
           "codigo": "EX-02"
         }
       ]
+    },
+    {
+      "nome": "TIMES",
+      "produtos": [
+        {
+          "nome": "MASCOTE DO FLAMENGO",
+          "descricao": "TAMANHO: aproximadamente 25 cm \n\n- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
+          "preco": "149,99",
+          "foto": "",
+          "cores": [],
+          "combos": {},
+          "maisVendido": 999,
+          "esgotado": false,
+          "codigo": "TIM-01"
+        }
+      ]
     }
   ],
   "banners": [
