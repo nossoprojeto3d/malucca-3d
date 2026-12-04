@@ -489,6 +489,17 @@
       "nome": "BRINQUEDOS",
       "produtos": [
         {
+          "nome": "CUBO INFINITO",
+          "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
+          "preco": "14,99",
+          "foto": "",
+          "cores": [],
+          "combos": {},
+          "maisVendido": null,
+          "esgotado": false,
+          "codigo": "BRI-03"
+        },
+        {
           "nome": "ESTRELA ARTICULADA",
           "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
           "preco": "24,99",
