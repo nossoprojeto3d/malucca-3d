@@ -1,38 +1,6 @@
 {
   "categorias": [
     {
-      "nome": "Produtos",
-      "produtos": [
-        {
-          "nome": "Produto de exemplo",
-          "descricao": "Troque este texto pela descrição do seu produto: o que é, tamanho, material e como usar.\n\nApague este exemplo quando cadastrar os seus produtos.",
-          "preco": "49,90",
-          "foto": "",
-          "cores": [],
-          "combos": {},
-          "maisVendido": 1,
-          "esgotado": false,
-          "codigo": "EX-01"
-        }
-      ]
-    },
-    {
-      "nome": "Brindes",
-      "produtos": [
-        {
-          "nome": "Brinde de exemplo",
-          "descricao": "Exemplo de produto vendido em quantidade, com desconto nos combos.\n\nApague este exemplo quando cadastrar os seus brindes.",
-          "preco": "9,90",
-          "foto": "",
-          "cores": [],
-          "combos": {},
-          "maisVendido": 999,
-          "esgotado": false,
-          "codigo": "EX-02"
-        }
-      ]
-    },
-    {
       "nome": "TIMES",
       "produtos": [
         {
@@ -714,15 +682,6 @@
       }
     ],
     "avisos": [],
-    "antesDePedir": [
-      {
-        "titulo": "Garantia",
-        "texto": "Exemplo: explique aqui a garantia dos seus produtos (o que cobre e por quanto tempo)."
-      },
-      {
-        "titulo": "Prazo de produção",
-        "texto": "Exemplo: em quantos dias o pedido fica pronto e como funciona a entrega."
-      }
-    ]
+    "antesDePedir": []
   }
 }
