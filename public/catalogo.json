@@ -52,13 +52,13 @@
   ],
   "marca": {
     "nome": "Malucca 3d",
-    "corBarra": "#23261c",
-    "corDestaque": "#c6f432",
-    "logo": "logo.svg",
-    "proporcao": 1,
-    "logoCores": "texto",
-    "icone": "apple-touch-icon.png",
-    "favicon": "favicon.png"
+    "corBarra": "#ffffff",
+    "corDestaque": "#ff6a00",
+    "logo": "marca/logo-mx8cff0g.png",
+    "proporcao": 1.5,
+    "logoCores": "original",
+    "icone": "marca/icone-mx8cff0g.png",
+    "favicon": "marca/favicon-mx8cff0g.png"
   },
   "loja": {
     "whatsapp": "5562991722385",
