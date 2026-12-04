@@ -192,6 +192,17 @@
           "maisVendido": null,
           "esgotado": false,
           "codigo": "ORG-01"
+        },
+        {
+          "nome": "SUPORTE DE CELULAR",
+          "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
+          "preco": "18,99",
+          "foto": "",
+          "cores": [],
+          "combos": {},
+          "maisVendido": null,
+          "esgotado": false,
+          "codigo": "ORG-03"
         }
       ]
     }
