@@ -582,6 +582,17 @@
       "nome": "NATAL",
       "produtos": [
         {
+          "nome": "ÁRVORE DE NATAL - COR ÚNICA",
+          "descricao": "TAMANHO: aproximadamente 12 cm\n\n- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
+          "preco": "14,99",
+          "foto": "",
+          "cores": [],
+          "combos": {},
+          "maisVendido": null,
+          "esgotado": false,
+          "codigo": "NAT-02"
+        },
+        {
           "nome": "SAGRADA FAMÍLIA",
           "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
           "preco": "24,99",
