@@ -760,14 +760,15 @@
     {
       "id": "exemplo",
       "ativo": true,
-      "modelo": "cartao",
-      "titulo": "Seu banner aqui",
-      "texto": "Troque o título, a frase, a cor e a foto na aba Banners do painel.",
+      "modelo": "dupla",
+      "titulo": "OS QUERIDINHOS DA MALUCCA",
+      "texto": "Modelos que fazem sucesso por aqui!",
       "botao": "Ver produtos",
-      "destino": "#categoria/Produtos",
+      "destino": "#categoria/TIMES",
       "fundo": "#23261c",
       "fotos": [
-        "EX-01"
+        "TIM-01",
+        "TIM-03"
       ],
       "varal": false,
       "estrelas": false
