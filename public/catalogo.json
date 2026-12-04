@@ -346,6 +346,17 @@
           "maisVendido": null,
           "esgotado": false,
           "codigo": "CHA-06"
+        },
+        {
+          "nome": "CHAVEIRO TAG NFC",
+          "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
+          "preco": "7,99",
+          "foto": "",
+          "cores": [],
+          "combos": {},
+          "maisVendido": null,
+          "esgotado": false,
+          "codigo": "CHA-10"
         }
       ]
     },
