@@ -276,6 +276,22 @@
           "codigo": "DEC-03"
         }
       ]
+    },
+    {
+      "nome": "CHAVEIROS E LEMBRANÇAS",
+      "produtos": [
+        {
+          "nome": "ABRIDOR DE LATA E GARRAFA",
+          "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
+          "preco": "6,99",
+          "foto": "",
+          "cores": [],
+          "combos": {},
+          "maisVendido": null,
+          "esgotado": false,
+          "codigo": "CHA-01"
+        }
+      ]
     }
   ],
   "banners": [
