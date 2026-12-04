@@ -374,6 +374,17 @@
       "nome": "RELIGIOSOS",
       "produtos": [
         {
+          "nome": "ANJINHO ILUMINADO G",
+          "descricao": "TAMANHO: aproximadamente 22,5 cm\n\n- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
+          "preco": "34,99",
+          "foto": "",
+          "cores": [],
+          "combos": {},
+          "maisVendido": null,
+          "esgotado": false,
+          "codigo": "REL-06"
+        },
+        {
           "nome": "ANJINHO ILUMINADO M",
           "descricao": "TAMANHO: aproximadamente 18,5 cm\n\n- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
           "preco": "29,99",
