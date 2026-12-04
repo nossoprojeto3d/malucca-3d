@@ -238,6 +238,22 @@
           "codigo": "ORG-03"
         }
       ]
+    },
+    {
+      "nome": "DECORAÇÃO CASA E ESCRITÓRIO",
+      "produtos": [
+        {
+          "nome": "KIT MÃE E FILHO",
+          "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
+          "preco": "89,99",
+          "foto": "",
+          "cores": [],
+          "combos": {},
+          "maisVendido": null,
+          "esgotado": false,
+          "codigo": "DEC-01"
+        }
+      ]
     }
   ],
   "banners": [
