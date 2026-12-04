@@ -167,6 +167,22 @@
           "codigo": "PER-04"
         }
       ]
+    },
+    {
+      "nome": "ORGANIZADORES",
+      "produtos": [
+        {
+          "nome": "KIT ORGANIZADOR DE MESA",
+          "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
+          "preco": "47,99",
+          "foto": "",
+          "cores": [],
+          "combos": {},
+          "maisVendido": null,
+          "esgotado": false,
+          "codigo": "ORG-01"
+        }
+      ]
     }
   ],
   "banners": [
