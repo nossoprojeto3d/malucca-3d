@@ -834,7 +834,7 @@
       "envio": "Enviamos para todo o Brasil"
     },
     "categoriasBrindes": [
-      "Brindes"
+      "CHAVEIROS E LEMBRANÇAS"
     ],
     "combos": [
       {
@@ -851,7 +851,6 @@
       }
     ],
     "avisos": [],
-    "antesDePedir": [],
-    "vendeBrindes": false
+    "antesDePedir": []
   }
 }
