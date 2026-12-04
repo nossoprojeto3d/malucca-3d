@@ -604,6 +604,17 @@
           "codigo": "NAT-03"
         },
         {
+          "nome": "GNOMO ENCANTADO",
+          "descricao": "TAMANHO: aproximadamente 20 cm\n\n- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
+          "preco": "44,99",
+          "foto": "",
+          "cores": [],
+          "combos": {},
+          "maisVendido": null,
+          "esgotado": false,
+          "codigo": "NAT-05"
+        },
+        {
           "nome": "PLACA DECORATIVA FELIZ NATAL",
           "descricao": "TAMANHO: aproximadamente 15 cm\n\n- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
           "preco": "19,99",
