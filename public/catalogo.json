@@ -374,6 +374,17 @@
       "nome": "RELIGIOSOS",
       "produtos": [
         {
+          "nome": "PAI NOSSO",
+          "descricao": "TAMANHO: aproximadamente 25 cm\n\n- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
+          "preco": "39,99",
+          "foto": "",
+          "cores": [],
+          "combos": {},
+          "maisVendido": 999,
+          "esgotado": false,
+          "codigo": "REL-02"
+        },
+        {
           "nome": "PORTA - TERÇO NOSSA SENHORA APARECIDA",
           "descricao": "TAMANHO: aproximadamente 17 cm\n\n- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
           "preco": "44,99",
