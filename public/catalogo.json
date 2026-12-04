@@ -851,6 +851,31 @@
       }
     ],
     "avisos": [],
-    "antesDePedir": []
+    "antesDePedir": [
+      {
+        "titulo": "GARANTIA",
+        "texto": "A garantia é válida exclusivamente para defeitos de fabricação. Não cobre danos causados por quedas, mau uso, alterações, exposição ao calor ou utilização inadequada do produto."
+      },
+      {
+        "titulo": "CUIDADOS COM OS PRODUTOS",
+        "texto": "As peças são produzidas em impressão 3D e podem sofrer deformações quando expostas a altas temperaturas, calor intenso ou sol direto. Evite deixar os produtos em locais muito quentes."
+      },
+      {
+        "titulo": "PRODUTOS ARTICULADOS",
+        "texto": "As peças articuladas são desenvolvidas para permitir movimentos específicos. Manuseie com cuidado, respeitando os limites de movimentação, sem forçar as articulações."
+      },
+      {
+        "titulo": "CORES, IMAGENS E ACABAMENTOS",
+        "texto": "As imagens apresentadas no site são ilustrativas. Podem ocorrer pequenas variações de tonalidade, acabamento e posicionamento das cores, especialmente em filamentos multicoloridos. Marcas sutis das camadas de impressão são características do processo de fabricação e não configuram defeitos."
+      },
+      {
+        "titulo": "PRODUTOS PERSONALIZADOS",
+        "texto": "Produtos personalizados são produzidos conforme as informações aprovadas no momento do pedido. Confira atentamente nomes, cores, medidas e demais detalhes antes de confirmar a encomenda."
+      },
+      {
+        "titulo": "PRAZO DE PRODUÇÃO",
+        "texto": "Alguns produtos são fabricados sob encomenda. O prazo de produção pode variar conforme o modelo, a quantidade e o nível de personalização. O prazo de envio ou entrega é considerado separadamente."
+      }
+    ]
   }
 }
