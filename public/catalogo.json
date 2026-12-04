@@ -369,6 +369,22 @@
           "codigo": "CHA-06"
         }
       ]
+    },
+    {
+      "nome": "RELIGIOSOS",
+      "produtos": [
+        {
+          "nome": "PORTA - TERÇO NOSSA SENHORA APARECIDA",
+          "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
+          "preco": "44,99",
+          "foto": "",
+          "cores": [],
+          "combos": {},
+          "maisVendido": 999,
+          "esgotado": false,
+          "codigo": "REL-01"
+        }
+      ]
     }
   ],
   "banners": [
