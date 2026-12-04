@@ -263,6 +263,17 @@
           "maisVendido": null,
           "esgotado": false,
           "codigo": "DEC-02"
+        },
+        {
+          "nome": "KIT MENTALIDADE DE SUCESSO",
+          "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
+          "preco": "89,99",
+          "foto": "",
+          "cores": [],
+          "combos": {},
+          "maisVendido": null,
+          "esgotado": false,
+          "codigo": "DEC-03"
         }
       ]
     }
