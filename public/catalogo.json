@@ -787,6 +787,21 @@
       ],
       "varal": false,
       "estrelas": false
+    },
+    {
+      "id": "banner-mx8io0elhpc",
+      "ativo": true,
+      "modelo": "arco",
+      "titulo": "FÉ E DEVOÇÃO",
+      "texto": "Peças especiais para expressar sua fé e decorar com significado!",
+      "botao": "Ver peças",
+      "destino": "#categoria/RELIGIOSOS",
+      "fundo": "#eef0e7",
+      "fotos": [
+        "REL-10"
+      ],
+      "varal": false,
+      "estrelas": false
     }
   ],
   "marca": {
