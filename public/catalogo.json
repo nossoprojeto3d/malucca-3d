@@ -301,6 +301,17 @@
           "maisVendido": null,
           "esgotado": false,
           "codigo": "CHA-02"
+        },
+        {
+          "nome": "CHAVEIRO PORTA ANEL",
+          "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
+          "preco": "6,99",
+          "foto": "",
+          "cores": [],
+          "combos": {},
+          "maisVendido": null,
+          "esgotado": false,
+          "codigo": "CHA-03"
         }
       ]
     }
