@@ -85,6 +85,17 @@
       "nome": "MINIATURAS",
       "produtos": [
         {
+          "nome": "MINI JESUS",
+          "descricao": "TAMANHO: aproximadamente 4 cm\n\n- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
+          "preco": "14,99",
+          "foto": "",
+          "cores": [],
+          "combos": {},
+          "maisVendido": 999,
+          "esgotado": false,
+          "codigo": "MIN-03"
+        },
+        {
           "nome": "MINI MARIA",
           "descricao": "TAMANHO: aproximadamente 4 cm\n\n- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
           "preco": "14,99",
