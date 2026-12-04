@@ -819,12 +819,12 @@
     "instagram": "malucca.3d",
     "portas": {
       "voce": {
-        "titulo": "Para você ou para presentear",
+        "titulo": "PARA VOCÊ OU PARA PRESENTEAR",
         "texto": "Uma ou mais peças.",
         "acao": "Ver produtos"
       },
       "brindes": {
-        "titulo": "Brindes para seus clientes",
+        "titulo": "BRINDES PARA SEUS CLIENTES",
         "texto": "Combos de 10, 30 e 50 unidades.",
         "acao": "Ver combos"
       }
@@ -833,6 +833,7 @@
       "regiao": "Atendemos a sua cidade e região",
       "envio": "Enviamos para todo o Brasil"
     },
+    "vendeBrindes": true,
     "categoriasBrindes": [
       "CHAVEIROS E LEMBRANÇAS"
     ],
