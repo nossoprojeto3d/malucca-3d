@@ -194,6 +194,17 @@
           "codigo": "ORG-01"
         },
         {
+          "nome": "ORGANIZADOR 5 EM 1",
+          "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
+          "preco": "27,99",
+          "foto": "",
+          "cores": [],
+          "combos": {},
+          "maisVendido": null,
+          "esgotado": false,
+          "codigo": "ORG-05"
+        },
+        {
           "nome": "PORTA CANETA",
           "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
           "preco": "19,99",
