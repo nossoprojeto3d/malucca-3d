@@ -336,6 +336,17 @@
           "codigo": "CHA-07"
         },
         {
+          "nome": "CHAVEIRO PERSONALIZADO - NOME",
+          "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
+          "preco": "5,99",
+          "foto": "",
+          "cores": [],
+          "combos": {},
+          "maisVendido": null,
+          "esgotado": false,
+          "codigo": "CHA-08"
+        },
+        {
           "nome": "CHAVEIRO PORTA ANEL",
           "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
           "preco": "6,99",
