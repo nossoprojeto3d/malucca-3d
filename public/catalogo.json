@@ -172,6 +172,17 @@
       "nome": "ORGANIZADORES",
       "produtos": [
         {
+          "nome": "BANDEJA ORGANIZADORA",
+          "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
+          "preco": "16,99",
+          "foto": "",
+          "cores": [],
+          "combos": {},
+          "maisVendido": null,
+          "esgotado": false,
+          "codigo": "ORG-02"
+        },
+        {
           "nome": "KIT ORGANIZADOR DE MESA",
           "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
           "preco": "47,99",
