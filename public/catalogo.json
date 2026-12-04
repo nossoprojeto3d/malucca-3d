@@ -1,7 +1,7 @@
 {
   "categorias": [
     {
-      "nome": "TIMES",
+      "nome": "Times",
       "produtos": [
         {
           "nome": "MASCOTE DO FLAMENGO",
@@ -50,7 +50,7 @@
       ]
     },
     {
-      "nome": "MINIATURAS",
+      "nome": "Miniaturas",
       "produtos": [
         {
           "nome": "MINI JESUS",
@@ -88,7 +88,7 @@
       ]
     },
     {
-      "nome": "PERSONALIZADOS",
+      "nome": "Personalizados",
       "produtos": [
         {
           "nome": "LETREIRO PERSONALIZADO",
@@ -137,7 +137,7 @@
       ]
     },
     {
-      "nome": "ORGANIZADORES",
+      "nome": "Organizadores",
       "produtos": [
         {
           "nome": "BANDEJA ORGANIZADORA",
@@ -208,7 +208,7 @@
       ]
     },
     {
-      "nome": "DECORAÇÃO CASA E ESCRITÓRIO",
+      "nome": "Decoração casa e escritório",
       "produtos": [
         {
           "nome": "KIT AMOR DE MÃE",
@@ -246,7 +246,7 @@
       ]
     },
     {
-      "nome": "CHAVEIROS E LEMBRANÇAS",
+      "nome": "Chaveiros e brindes",
       "produtos": [
         {
           "nome": "ABRIDOR DE LATA E GARRAFA",
@@ -339,7 +339,7 @@
       ]
     },
     {
-      "nome": "RELIGIOSOS",
+      "nome": "Religiosos",
       "produtos": [
         {
           "nome": "ANJINHO ILUMINADO G",
@@ -454,7 +454,7 @@
       ]
     },
     {
-      "nome": "BRINQUEDOS",
+      "nome": "Brinquedos",
       "produtos": [
         {
           "nome": "CUBO INFINITO",
@@ -547,7 +547,7 @@
       ]
     },
     {
-      "nome": "NATAL",
+      "nome": "Natal",
       "produtos": [
         {
           "nome": "ÁRVORE DE NATAL - COR ÚNICA",
@@ -768,7 +768,7 @@
       "titulo": "OS QUERIDINHOS DA MALUCCA",
       "texto": "Modelos que fazem sucesso por aqui!",
       "botao": "Ver produtos",
-      "destino": "#categoria/TIMES",
+      "destino": "#categoria/Times",
       "fundo": "#23261c",
       "fotos": [
         "TIM-01",
@@ -784,7 +784,7 @@
       "titulo": "ESPECIAL DE NATAL",
       "texto": "Detalhes especiais para deixar o seu Natal ainda mais encantador!",
       "botao": "Ver peças",
-      "destino": "#categoria/NATAL",
+      "destino": "#categoria/Natal",
       "fundo": "#eef0e7",
       "fotos": [
         "NAT-14"
@@ -799,7 +799,7 @@
       "titulo": "FÉ E DEVOÇÃO",
       "texto": "Peças especiais para expressar sua fé e decorar com significado!",
       "botao": "Ver peças",
-      "destino": "#categoria/RELIGIOSOS",
+      "destino": "#categoria/Religiosos",
       "fundo": "#ffa57d",
       "fotos": [
         "REL-10"
@@ -839,7 +839,7 @@
     },
     "vendeBrindes": true,
     "categoriasBrindes": [
-      "CHAVEIROS E LEMBRANÇAS"
+      "Chaveiros e brindes"
     ],
     "combos": [
       {
