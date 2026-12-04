@@ -1,0 +1,81 @@
+{
+  "categorias": [
+    {
+      "nome": "Produtos",
+      "produtos": [
+        {
+          "nome": "Produto de exemplo",
+          "descricao": "Troque este texto pela descrição do seu produto: o que é, tamanho, material e como usar.\n\nApague este exemplo quando cadastrar os seus produtos.",
+          "preco": "49,90",
+          "foto": "",
+          "cores": [],
+          "combos": {},
+          "maisVendido": 1,
+          "esgotado": false,
+          "codigo": "EX-01"
+        }
+      ]
+    },
+    {
+      "nome": "Brindes",
+      "produtos": [
+        {
+          "nome": "Brinde de exemplo",
+          "descricao": "Exemplo de produto vendido em quantidade, com desconto nos combos.\n\nApague este exemplo quando cadastrar os seus brindes.",
+          "preco": "9,90",
+          "foto": "",
+          "cores": [],
+          "combos": {},
+          "maisVendido": 999,
+          "esgotado": false,
+          "codigo": "EX-02"
+        }
+      ]
+    }
+  ],
+  "banners": [
+    {
+      "id": "exemplo",
+      "ativo": true,
+      "modelo": "cartao",
+      "titulo": "Seu banner aqui",
+      "texto": "Troque o título, a frase, a cor e a foto na aba Banners do painel.",
+      "botao": "Ver produtos",
+      "destino": "#categoria/Produtos",
+      "fundo": "#23261c",
+      "fotos": ["EX-01"],
+      "varal": false,
+      "estrelas": false
+    }
+  ],
+  "marca": {
+    "nome": "Minha Loja",
+    "corBarra": "#23261c",
+    "corDestaque": "#c6f432",
+    "logo": "logo.svg",
+    "proporcao": 1,
+    "logoCores": "texto",
+    "icone": "apple-touch-icon.png",
+    "favicon": "favicon.png"
+  },
+  "loja": {
+    "whatsapp": "",
+    "instagram": "",
+    "portas": {
+      "voce": { "titulo": "Para você ou para presentear", "texto": "Uma ou mais peças.", "acao": "Ver produtos" },
+      "brindes": { "titulo": "Brindes para seus clientes", "texto": "Combos de 10, 30 e 50 unidades.", "acao": "Ver combos" }
+    },
+    "rodape": { "regiao": "Atendemos a sua cidade e região", "envio": "Enviamos para todo o Brasil" },
+    "categoriasBrindes": ["Brindes"],
+    "combos": [
+      { "quantidade": 10, "desconto": 5 },
+      { "quantidade": 30, "desconto": 10 },
+      { "quantidade": 50, "desconto": 15 }
+    ],
+    "avisos": [],
+    "antesDePedir": [
+      { "titulo": "Garantia", "texto": "Exemplo: explique aqui a garantia dos seus produtos (o que cobre e por quanto tempo)." },
+      { "titulo": "Prazo de produção", "texto": "Exemplo: em quantos dias o pedido fica pronto e como funciona a entrega." }
+    ]
+  }
+}

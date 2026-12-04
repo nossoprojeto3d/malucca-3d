@@ -1,0 +1,109 @@
+# Monta o site desta loja com o código central (nossoprojeto3d/catalogo) + os dados
+# deste repositório (pasta public/) e publica no GitHub Pages em
+# https://nossoprojeto3d.com.br/<nome-do-repositório>/.
+# Roda a cada gravação do painel e, de hora em hora, confere se o código central mudou
+# (se não mudou, para logo no começo, sem montar nada). Com `dominio` no catalogo.json, o site
+# é montado na raiz do domínio próprio (o GitHub leva o endereço antigo para lá).
+#
+# Dois jobs (montar e publicar), como no catálogo central: o pacote do site termina de subir
+# antes da publicação começar, e a publicação tenta de novo sozinha uma vez, porque o GitHub
+# às vezes ainda não acha o pacote "github-pages" logo depois do envio (falhas de 29 e 30/11/2026).
+# No próprio modelo (catalogo-modelo, sem Pages) nada roda; só nas lojas criadas a partir dele.
+name: Publicar a loja
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '23 * * * *'
+  repository_dispatch:
+    types: [codigo-atualizado]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Uma publicação por vez; a conferência de hora em hora nunca cancela uma gravação do painel.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  montar:
+    if: github.repository != 'nossoprojeto3d/catalogo-modelo'
+    runs-on: ubuntu-latest
+    outputs:
+      pular: ${{ steps.conferir.outputs.pular }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          repository: nossoprojeto3d/catalogo
+          path: codigo
+      - uses: actions/checkout@v5
+        with:
+          path: dados
+      - name: Onde o site fica
+        id: endereco
+        run: |
+          dominio=$(jq -r '.dominio // empty' dados/public/catalogo.json)
+          if [ -n "$dominio" ]; then
+            echo "base=/" >> "$GITHUB_OUTPUT"
+            echo "site=https://$dominio/" >> "$GITHUB_OUTPUT"
+          else
+            echo "base=/${{ github.event.repository.name }}/" >> "$GITHUB_OUTPUT"
+            echo "site=https://nossoprojeto3d.com.br/${{ github.event.repository.name }}/" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Ver se o código central mudou
+        id: conferir
+        if: github.event_name == 'schedule'
+        run: |
+          novo=$(git -C codigo rev-parse HEAD)
+          no_ar=$(curl -fsSL "${{ steps.endereco.outputs.site }}versao-codigo.txt" || true)
+          echo "código: $novo / no ar: $no_ar"
+          if [ "$novo" = "$no_ar" ]; then echo "pular=true" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/setup-node@v5
+        if: steps.conferir.outputs.pular != 'true'
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: codigo/package-lock.json
+      - name: Trocar os dados da Nosso Projeto pelos desta loja
+        if: steps.conferir.outputs.pular != 'true'
+        run: |
+          cd codigo/public
+          rm -rf catalogo.json imagens banners marca logo.svg logo.png og-image.jpg favicon.png apple-touch-icon.png medicao.js
+          cp -R ../../dados/public/. .
+      - name: Montar
+        if: steps.conferir.outputs.pular != 'true'
+        working-directory: codigo
+        env:
+          BASE: ${{ steps.endereco.outputs.base }}
+          URL_DO_SITE: ${{ steps.endereco.outputs.site }}
+          VITE_LOJA: ${{ github.event.repository.name }}
+        run: |
+          npm ci
+          npm run build
+          git rev-parse HEAD > dist/versao-codigo.txt
+      - uses: actions/upload-pages-artifact@v5
+        if: steps.conferir.outputs.pular != 'true'
+        with:
+          path: codigo/dist
+
+  publicar:
+    needs: montar
+    if: needs.montar.outputs.pular != 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy2.outputs.page_url }}
+    steps:
+      - id: deploy
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+      - if: steps.deploy.outcome == 'failure'
+        run: sleep 30
+      - id: deploy2
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v5
