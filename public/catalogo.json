@@ -290,6 +290,17 @@
           "maisVendido": null,
           "esgotado": false,
           "codigo": "CHA-01"
+        },
+        {
+          "nome": "BANDEJA PORTA JOIAS",
+          "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
+          "preco": "14,99",
+          "foto": "",
+          "cores": [],
+          "combos": {},
+          "maisVendido": null,
+          "esgotado": false,
+          "codigo": "CHA-02"
         }
       ]
     }
