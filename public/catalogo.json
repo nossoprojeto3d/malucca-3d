@@ -374,6 +374,17 @@
       "nome": "RELIGIOSOS",
       "produtos": [
         {
+          "nome": "NOSSA SENHORA - IMAGEM DECORATIVA",
+          "descricao": "TAMANHO: aproximadamente 13 cm\n\n- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
+          "preco": "29,99",
+          "foto": "",
+          "cores": [],
+          "combos": {},
+          "maisVendido": null,
+          "esgotado": false,
+          "codigo": "REL-03"
+        },
+        {
           "nome": "PAI NOSSO",
           "descricao": "TAMANHO: aproximadamente 25 cm\n\n- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
           "preco": "39,99",
