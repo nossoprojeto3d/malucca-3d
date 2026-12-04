@@ -154,6 +154,17 @@
           "maisVendido": null,
           "esgotado": false,
           "codigo": "PER-02"
+        },
+        {
+          "nome": "PLACA PERSONALIZADA - PROFISSÕES",
+          "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
+          "preco": "54,99",
+          "foto": "",
+          "cores": [],
+          "combos": {},
+          "maisVendido": null,
+          "esgotado": false,
+          "codigo": "PER-04"
         }
       ]
     }
