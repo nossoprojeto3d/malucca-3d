@@ -252,6 +252,17 @@
           "maisVendido": null,
           "esgotado": false,
           "codigo": "DEC-01"
+        },
+        {
+          "nome": "KIT FAMÍLIA",
+          "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
+          "preco": "69,99",
+          "foto": "",
+          "cores": [],
+          "combos": {},
+          "maisVendido": null,
+          "esgotado": false,
+          "codigo": "DEC-02"
         }
       ]
     }
