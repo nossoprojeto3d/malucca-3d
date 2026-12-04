@@ -194,6 +194,17 @@
           "codigo": "ORG-01"
         },
         {
+          "nome": "PORTA CANETA",
+          "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
+          "preco": "19,99",
+          "foto": "",
+          "cores": [],
+          "combos": {},
+          "maisVendido": null,
+          "esgotado": false,
+          "codigo": "ORG-04"
+        },
+        {
           "nome": "SUPORTE DE CELULAR",
           "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
           "preco": "18,99",
