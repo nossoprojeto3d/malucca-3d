@@ -489,6 +489,17 @@
       "nome": "BRINQUEDOS",
       "produtos": [
         {
+          "nome": "ESTRELA ARTICULADA",
+          "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
+          "preco": "24,99",
+          "foto": "",
+          "cores": [],
+          "combos": {},
+          "maisVendido": null,
+          "esgotado": false,
+          "codigo": "BRI-02"
+        },
+        {
           "nome": "OVO DE DRAGÃO",
           "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
           "preco": "24,99",
