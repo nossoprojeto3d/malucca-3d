@@ -484,6 +484,22 @@
           "codigo": "REL-01"
         }
       ]
+    },
+    {
+      "nome": "BRINQUEDOS",
+      "produtos": [
+        {
+          "nome": "OVO DE DRAGÃO",
+          "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
+          "preco": "24,99",
+          "foto": "",
+          "cores": [],
+          "combos": {},
+          "maisVendido": null,
+          "esgotado": false,
+          "codigo": "BRI-01"
+        }
+      ]
     }
   ],
   "banners": [
