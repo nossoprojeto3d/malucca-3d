@@ -511,6 +511,17 @@
           "codigo": "BRI-02"
         },
         {
+          "nome": "HEXÁGONO ARTICULADO",
+          "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
+          "preco": "34,99",
+          "foto": "",
+          "cores": [],
+          "combos": {},
+          "maisVendido": null,
+          "esgotado": false,
+          "codigo": "BRI-04"
+        },
+        {
           "nome": "OVO DE DRAGÃO",
           "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
           "preco": "24,99",
