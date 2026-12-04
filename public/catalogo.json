@@ -47,6 +47,17 @@
           "codigo": "TIM-01"
         },
         {
+          "nome": "MASCOTE DO GOIÁS",
+          "descricao": "TAMANHO: aproximadamente 25 cm\n\n- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
+          "preco": "159,99",
+          "foto": "",
+          "cores": [],
+          "combos": {},
+          "maisVendido": null,
+          "esgotado": false,
+          "codigo": "TIM-04"
+        },
+        {
           "nome": "MASCOTE DO PALMEIRAS",
           "descricao": "TAMANHO: aproximadamente 30 cm \n\n- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
           "preco": "169,99",
