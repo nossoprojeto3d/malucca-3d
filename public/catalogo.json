@@ -594,6 +594,23 @@
           "codigo": "NAT-05"
         },
         {
+          "nome": "KIT NATAL ILUMINADO",
+          "descricao": "TAMANHO: aproximadamente 9 cm\n\n- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
+          "preco": "28,99",
+          "versoes": [
+            {
+              "nome": "BONECO NATAL ENCANTADO - UNIDADE",
+              "preco": "28,99"
+            }
+          ],
+          "foto": "",
+          "cores": [],
+          "combos": {},
+          "maisVendido": null,
+          "esgotado": false,
+          "codigo": "NAT-15"
+        },
+        {
           "nome": "KIT PRESÉPIO ENCANTADO",
           "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
           "preco": "69,99",
