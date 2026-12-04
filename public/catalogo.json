@@ -43,13 +43,15 @@
       "botao": "Ver produtos",
       "destino": "#categoria/Produtos",
       "fundo": "#23261c",
-      "fotos": ["EX-01"],
+      "fotos": [
+        "EX-01"
+      ],
       "varal": false,
       "estrelas": false
     }
   ],
   "marca": {
-    "nome": "Minha Loja",
+    "nome": "Malucca 3d",
     "corBarra": "#23261c",
     "corDestaque": "#c6f432",
     "logo": "logo.svg",
@@ -59,23 +61,51 @@
     "favicon": "favicon.png"
   },
   "loja": {
-    "whatsapp": "",
-    "instagram": "",
+    "whatsapp": "5562991722385",
+    "instagram": "malucca.3d",
     "portas": {
-      "voce": { "titulo": "Para você ou para presentear", "texto": "Uma ou mais peças.", "acao": "Ver produtos" },
-      "brindes": { "titulo": "Brindes para seus clientes", "texto": "Combos de 10, 30 e 50 unidades.", "acao": "Ver combos" }
+      "voce": {
+        "titulo": "Para você ou para presentear",
+        "texto": "Uma ou mais peças.",
+        "acao": "Ver produtos"
+      },
+      "brindes": {
+        "titulo": "Brindes para seus clientes",
+        "texto": "Combos de 10, 30 e 50 unidades.",
+        "acao": "Ver combos"
+      }
     },
-    "rodape": { "regiao": "Atendemos a sua cidade e região", "envio": "Enviamos para todo o Brasil" },
-    "categoriasBrindes": ["Brindes"],
+    "rodape": {
+      "regiao": "Atendemos a sua cidade e região",
+      "envio": "Enviamos para todo o Brasil"
+    },
+    "categoriasBrindes": [
+      "Brindes"
+    ],
     "combos": [
-      { "quantidade": 10, "desconto": 5 },
-      { "quantidade": 30, "desconto": 10 },
-      { "quantidade": 50, "desconto": 15 }
+      {
+        "quantidade": 10,
+        "desconto": 5
+      },
+      {
+        "quantidade": 30,
+        "desconto": 10
+      },
+      {
+        "quantidade": 50,
+        "desconto": 15
+      }
     ],
     "avisos": [],
     "antesDePedir": [
-      { "titulo": "Garantia", "texto": "Exemplo: explique aqui a garantia dos seus produtos (o que cobre e por quanto tempo)." },
-      { "titulo": "Prazo de produção", "texto": "Exemplo: em quantos dias o pedido fica pronto e como funciona a entrega." }
+      {
+        "titulo": "Garantia",
+        "texto": "Exemplo: explique aqui a garantia dos seus produtos (o que cobre e por quanto tempo)."
+      },
+      {
+        "titulo": "Prazo de produção",
+        "texto": "Exemplo: em quantos dias o pedido fica pronto e como funciona a entrega."
+      }
     ]
   }
 }
