@@ -553,6 +553,17 @@
           "maisVendido": null,
           "esgotado": false,
           "codigo": "BRI-01"
+        },
+        {
+          "nome": "TORRE DE DINOSSAURO",
+          "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
+          "preco": "29,99",
+          "foto": "",
+          "cores": [],
+          "combos": {},
+          "maisVendido": null,
+          "esgotado": false,
+          "codigo": "BRI-07"
         }
       ]
     }
