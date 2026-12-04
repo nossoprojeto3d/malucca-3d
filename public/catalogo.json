@@ -772,6 +772,21 @@
       ],
       "varal": false,
       "estrelas": false
+    },
+    {
+      "id": "banner-mx8ilcirgb3",
+      "ativo": true,
+      "modelo": "cartao",
+      "titulo": "ESPECIAL DE NATAL",
+      "texto": "Detalhes especiais para deixar o seu Natal ainda mais encantador!",
+      "botao": "Ver peças",
+      "destino": "#categoria/NATAL",
+      "fundo": "#eef0e7",
+      "fotos": [
+        "NAT-14"
+      ],
+      "varal": false,
+      "estrelas": false
     }
   ],
   "marca": {
