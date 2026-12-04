@@ -47,6 +47,17 @@
           "codigo": "TIM-01"
         },
         {
+          "nome": "MASCOTE DO PALMEIRAS",
+          "descricao": "TAMANHO: aproximadamente 30 cm \n\n- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
+          "preco": "169,99",
+          "foto": "",
+          "cores": [],
+          "combos": {},
+          "maisVendido": 999,
+          "esgotado": false,
+          "codigo": "TIM-03"
+        },
+        {
           "nome": "MASCOTE DO VILA NOVA",
           "descricao": "TAMANHO: aproximadamente 25 cm \n\n- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
           "preco": "129,99",
