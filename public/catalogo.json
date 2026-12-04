@@ -94,6 +94,17 @@
           "maisVendido": null,
           "esgotado": false,
           "codigo": "MIN-01"
+        },
+        {
+          "nome": "MINI PAPAI NOEL",
+          "descricao": "TAMANHO: aproximadamente 4 cm\n\n- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
+          "preco": "14,99",
+          "foto": "",
+          "cores": [],
+          "combos": {},
+          "maisVendido": null,
+          "esgotado": false,
+          "codigo": "MIN-02"
         }
       ]
     }
