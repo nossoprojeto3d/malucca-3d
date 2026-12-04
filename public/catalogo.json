@@ -500,6 +500,17 @@
           "codigo": "BRI-03"
         },
         {
+          "nome": "DESAFIO DAS GARRAFAS",
+          "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
+          "preco": "54,99",
+          "foto": "",
+          "cores": [],
+          "combos": {},
+          "maisVendido": null,
+          "esgotado": false,
+          "codigo": "BRI-08"
+        },
+        {
           "nome": "ESPADA ARTICULADA",
           "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
           "preco": "34,99",
