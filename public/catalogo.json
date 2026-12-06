@@ -111,6 +111,17 @@
           "maisVendido": null,
           "esgotado": false,
           "codigo": "PER-01"
+        },
+        {
+          "nome": "PLACA DECORATIVA - LOGO MARCA",
+          "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
+          "preco": "54,99",
+          "foto": "",
+          "cores": [],
+          "combos": {},
+          "maisVendido": null,
+          "esgotado": false,
+          "codigo": "PER-02"
         }
       ]
     },
@@ -220,17 +231,6 @@
           "maisVendido": 999,
           "esgotado": false,
           "codigo": "DEC-03"
-        },
-        {
-          "nome": "PLACA DECORATIVA - LOGO MARCA",
-          "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
-          "preco": "54,99",
-          "foto": "",
-          "cores": [],
-          "combos": {},
-          "maisVendido": null,
-          "esgotado": false,
-          "codigo": "PER-02"
         },
         {
           "nome": "PLACA PERSONALIZADA - PROFISSÕES",
