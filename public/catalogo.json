@@ -91,17 +91,6 @@
       "nome": "Personalizados",
       "produtos": [
         {
-          "nome": "LETREIRO PERSONALIZADO",
-          "descricao": "TAMANHO: aproximadamente 15 cm\n\n- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
-          "preco": "49,99",
-          "foto": "",
-          "cores": [],
-          "combos": {},
-          "maisVendido": null,
-          "esgotado": false,
-          "codigo": "PER-01"
-        },
-        {
           "nome": "MINI MICROFONE",
           "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
           "preco": "29,99",
@@ -242,6 +231,17 @@
           "maisVendido": 999,
           "esgotado": false,
           "codigo": "DEC-03"
+        },
+        {
+          "nome": "LETREIRO PERSONALIZADO",
+          "descricao": "TAMANHO: aproximadamente 15 cm\n\n- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
+          "preco": "49,99",
+          "foto": "",
+          "cores": [],
+          "combos": {},
+          "maisVendido": null,
+          "esgotado": false,
+          "codigo": "PER-01"
         }
       ]
     },
