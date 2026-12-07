@@ -4,6 +4,17 @@
       "nome": "Times",
       "produtos": [
         {
+          "nome": "COPO CORINTHIANS",
+          "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
+          "preco": "119,99",
+          "foto": "",
+          "cores": [],
+          "combos": {},
+          "maisVendido": null,
+          "esgotado": false,
+          "codigo": "TIM-08"
+        },
+        {
           "nome": "COPO FLAMENGO",
           "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
           "preco": "119,99",
