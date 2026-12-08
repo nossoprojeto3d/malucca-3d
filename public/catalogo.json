@@ -850,6 +850,32 @@
           "codigo": "NAT-05"
         },
         {
+          "nome": "KIT ÁRVORES DE NATAL",
+          "descricao": "TAMANHO: aproximadamente 15 cm\n\n- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
+          "preco": "18,99",
+          "versoes": [
+            {
+              "nome": "KIT ÁRVORES DE NATAL",
+              "preco": "49,99"
+            },
+            {
+              "nome": "ÁRVORE DE NATAL UNIDADE",
+              "preco": "18,99"
+            }
+          ],
+          "foto": "",
+          "cores": [
+            "VERDE",
+            "VERMELHO",
+            "BRANCO",
+            "DOURADO"
+          ],
+          "combos": {},
+          "maisVendido": null,
+          "esgotado": false,
+          "codigo": "NAT-19"
+        },
+        {
           "nome": "KIT FELIZ NATAL",
           "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
           "preco": "49,99",
