@@ -674,7 +674,10 @@
           "descricao": "TAMANHO: aproximadamente 17 cm\n\n- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
           "preco": "44,99",
           "foto": "",
-          "cores": [],
+          "cores": [
+            "BRANCO",
+            "PEROLADO"
+          ],
           "combos": {},
           "maisVendido": null,
           "esgotado": false,
