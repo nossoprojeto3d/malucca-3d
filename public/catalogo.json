@@ -181,7 +181,12 @@
           "descricao": "TAMANHO: aproximadamente 15 cm\n\n- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
           "preco": "49,99",
           "foto": "",
-          "cores": [],
+          "cores": [
+            "ROSA",
+            "AZUL",
+            "VERDE",
+            "VERMELHO"
+          ],
           "combos": {},
           "maisVendido": null,
           "esgotado": false,
