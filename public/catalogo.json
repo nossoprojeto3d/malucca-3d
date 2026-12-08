@@ -547,7 +547,7 @@
             "LARANJA"
           ],
           "combos": {},
-          "maisVendido": 999,
+          "maisVendido": null,
           "esgotado": false,
           "codigo": "CHA-10"
         }
