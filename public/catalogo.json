@@ -638,7 +638,10 @@
           "descricao": "TAMANHO: aproximadamente 13 cm\n\n- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
           "preco": "29,99",
           "foto": "",
-          "cores": [],
+          "cores": [
+            "PRETO",
+            "BRANCO"
+          ],
           "combos": {},
           "maisVendido": null,
           "esgotado": false,
