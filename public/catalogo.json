@@ -452,6 +452,17 @@
           "codigo": "REL-06"
         },
         {
+          "nome": "ANJINHO ILUMINADO - M",
+          "descricao": "TAMANHO: aproximadamente 18,5 cm\n\n- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
+          "preco": "29,99",
+          "foto": "",
+          "cores": [],
+          "combos": {},
+          "maisVendido": null,
+          "esgotado": false,
+          "codigo": "REL-05"
+        },
+        {
           "nome": "ANJINHO ILUMINADO - P",
           "descricao": "TAMANHO: aproximadamente 14,5 cm\n\n- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
           "preco": "24,99",
@@ -461,17 +472,6 @@
           "maisVendido": null,
           "esgotado": false,
           "codigo": "REL-04"
-        },
-        {
-          "nome": "ANJINHO ILUMINADO M",
-          "descricao": "TAMANHO: aproximadamente 18,5 cm\n\n- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
-          "preco": "29,99",
-          "foto": "",
-          "cores": [],
-          "combos": {},
-          "maisVendido": null,
-          "esgotado": false,
-          "codigo": "REL-05"
         },
         {
           "nome": "JESUS CRISTO - BUSTO G",
