@@ -397,8 +397,9 @@
             "VERMELHO",
             "VERDE",
             "BRANCO",
-            "BEGE",
-            "LARANJA"
+            "LARANJA",
+            "PRETO",
+            "CARAMELO"
           ],
           "combos": {},
           "maisVendido": null,
