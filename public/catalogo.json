@@ -603,7 +603,9 @@
           "descricao": "TAMANHO: aproximadamente 14 cm\n\n-Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
           "preco": "45,00",
           "foto": "",
-          "cores": [],
+          "cores": [
+            "MARMORIZADO"
+          ],
           "combos": {},
           "maisVendido": null,
           "esgotado": false,
