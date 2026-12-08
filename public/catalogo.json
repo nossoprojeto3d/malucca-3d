@@ -341,7 +341,10 @@
           "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
           "preco": "89,99",
           "foto": "",
-          "cores": [],
+          "cores": [
+            "BEGE",
+            "CARAMELO"
+          ],
           "combos": {},
           "maisVendido": null,
           "esgotado": false,
