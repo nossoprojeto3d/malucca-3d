@@ -240,7 +240,12 @@
           "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
           "preco": "47,99",
           "foto": "",
-          "cores": [],
+          "cores": [
+            "BRANCO",
+            "PRETO",
+            "BEGE",
+            "MARROM"
+          ],
           "combos": {},
           "maisVendido": 999,
           "esgotado": false,
