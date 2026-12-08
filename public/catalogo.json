@@ -380,7 +380,15 @@
           "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
           "preco": "6,99",
           "foto": "",
-          "cores": [],
+          "cores": [
+            "PRETO",
+            "BRANCO",
+            "AZUL",
+            "VERDE",
+            "VERMELHO",
+            "LARANJA",
+            "ROSA"
+          ],
           "combos": {},
           "maisVendido": null,
           "esgotado": false,
