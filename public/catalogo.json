@@ -481,7 +481,10 @@
             "ROSA",
             "VERMELHO",
             "PRETO",
-            "BRANCO"
+            "BRANCO",
+            "VERDE",
+            "AZUL",
+            "LARANJA"
           ],
           "combos": {},
           "maisVendido": null,
