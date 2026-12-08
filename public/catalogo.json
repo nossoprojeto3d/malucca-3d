@@ -371,7 +371,7 @@
           "foto": "",
           "cores": [],
           "combos": {},
-          "maisVendido": 999,
+          "maisVendido": null,
           "esgotado": false,
           "codigo": "DEC-03"
         }
