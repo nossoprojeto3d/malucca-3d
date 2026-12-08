@@ -589,7 +589,10 @@
           "descricao": "TAMANHO: aproximadamente 22 cm\n\n- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
           "preco": "85,00",
           "foto": "",
-          "cores": [],
+          "cores": [
+            "MARMORIZADO",
+            "PEROLADO"
+          ],
           "combos": {},
           "maisVendido": 999,
           "esgotado": false,
