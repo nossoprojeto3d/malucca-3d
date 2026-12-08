@@ -48,17 +48,6 @@
           "codigo": "TIM-09"
         },
         {
-          "nome": "MASCOTE CRUZEIRO",
-          "descricao": "ACOMPANHA: base personalizada com o escudo\nTAMANHO: aproximadamente 25 cm\n\n- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
-          "preco": "159,99",
-          "foto": "",
-          "cores": [],
-          "combos": {},
-          "maisVendido": null,
-          "esgotado": false,
-          "codigo": "TIM-06"
-        },
-        {
           "nome": "MASCOTE DO CORINTHIANS",
           "descricao": "TAMANHO: aproximadamente 27 cm\n\n- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
           "preco": "149,99",
@@ -68,6 +57,17 @@
           "maisVendido": null,
           "esgotado": false,
           "codigo": "TIM-05"
+        },
+        {
+          "nome": "MASCOTE DO CRUZEIRO",
+          "descricao": "ACOMPANHA: base personalizada com o escudo\nTAMANHO: aproximadamente 25 cm\n\n- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
+          "preco": "159,99",
+          "foto": "",
+          "cores": [],
+          "combos": {},
+          "maisVendido": null,
+          "esgotado": false,
+          "codigo": "TIM-06"
         },
         {
           "nome": "MASCOTE DO FLAMENGO",
