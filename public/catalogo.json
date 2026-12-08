@@ -246,7 +246,7 @@
             "MARROM"
           ],
           "combos": {},
-          "maisVendido": 999,
+          "maisVendido": null,
           "esgotado": false,
           "codigo": "ORG-01"
         },
