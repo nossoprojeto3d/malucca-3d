@@ -119,6 +119,25 @@
       "nome": "Miniaturas",
       "produtos": [
         {
+          "nome": "MINI ÁLBUM DE FOTOS - CHAVEIRO",
+          "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!  \n\nOS VALORES PODEM VARIAR CONFORME MODELO, TAMANHO E NÍVEL DE DETALHES!",
+          "preco": "19,99",
+          "foto": "",
+          "cores": [
+            "AZUL",
+            "ROSA",
+            "VERDE",
+            "LARANJA",
+            "VERMELHO",
+            "PRETO",
+            "BRANCO"
+          ],
+          "combos": {},
+          "maisVendido": 999,
+          "esgotado": false,
+          "codigo": "CHA-11"
+        },
+        {
           "nome": "MINI JESUS",
           "descricao": "TAMANHO: aproximadamente 4 cm\n\n- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!",
           "preco": "14,99",
@@ -561,25 +580,6 @@
           "maisVendido": null,
           "esgotado": false,
           "codigo": "CHA-10"
-        },
-        {
-          "nome": "MINI ÁLBUM DE FOTOS - CHAVEIRO",
-          "descricao": "- Para pedidos em quantidade ou peças personalizadas, entre em contato conosco pelo WhatsApp!  \n\nOS VALORES PODEM VARIAR CONFORME MODELO, TAMANHO E NÍVEL DE DETALHES!",
-          "preco": "19,99",
-          "foto": "",
-          "cores": [
-            "AZUL",
-            "ROSA",
-            "VERDE",
-            "LARANJA",
-            "VERMELHO",
-            "PRETO",
-            "BRANCO"
-          ],
-          "combos": {},
-          "maisVendido": 999,
-          "esgotado": false,
-          "codigo": "CHA-11"
         }
       ]
     },
